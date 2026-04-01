@@ -1,2 +1,2 @@
 # docker-python-app
-docker ödevi
+docker ödevi 
